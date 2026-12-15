@@ -103,7 +103,7 @@ def headers(api_key: Optional[str]) -> dict[str, str]:
     key = api_key if api_key is not None else os.getenv("ANTAPI_API_KEY", "")
     if not key.strip():
         raise ValueError("Missing API key")
-    return {"Authorization": "Bearer " + key, "User-Agent": "antapi-python/0.1.0"}
+    return {"Authorization": "Bearer " + key, "User-Agent": "antapi-python/0.1.1"}
 
 
 def prepare(

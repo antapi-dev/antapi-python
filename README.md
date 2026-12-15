@@ -77,7 +77,7 @@ For [signed callbacks](https://antapi.dev/docs/apis/whois/batch), supply `webhoo
 
 [Domain profile](https://antapi.dev/tools/domain-profile) · [WHOIS](https://antapi.dev/tools/whois) · [DNS](https://antapi.dev/tools/dns) · [Email security](https://antapi.dev/tools/email-security) · [TLS](https://antapi.dev/tools/ssl-checker) · [IP/ASN](https://antapi.dev/tools/ip-lookup)
 
-For agents, connect to the [hosted MCP server](https://github.com/antapi-dev/antapi-mcp) at `https://api.antapi.dev/mcp` using browser OAuth. [MCP setup](https://antapi.dev/docs/connect/mcp) · [CLI](https://github.com/antapi-dev/antapi-cli) · [API documentation](https://antapi.dev/docs)
+For agents, connect to the [hosted MCP server](https://github.com/antapi-dev/antapi-mcp) at `https://api.antapi.dev/mcp` using browser OAuth. [SDK guide](https://antapi.dev/docs/connect/sdks) · [MCP setup](https://antapi.dev/docs/connect/mcp) · [CLI](https://github.com/antapi-dev/antapi-cli) · [API documentation](https://antapi.dev/docs)
 
 ## Development
 

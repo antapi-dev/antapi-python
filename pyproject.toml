@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "antapi"
-version = "0.1.0"
+version = "0.1.1"
 description = "Sync and async AntAPI clients for domain risk, WHOIS, DNS, TLS, IP, web, OCR and speech"
 readme = "README.md"
 license = {text = "MIT"}
@@ -14,7 +14,7 @@ keywords = ["whois", "rdap", "dns", "dmarc", "spf", "ssl-checker", "ip-geolocati
 classifiers = ["Programming Language :: Python :: 3", "Typing :: Typed", "Framework :: AsyncIO"]
 
 [project.urls]
-Documentation = "https://antapi.dev/docs"
+Documentation = "https://antapi.dev/docs/connect/sdks"
 Repository = "https://github.com/antapi-dev/antapi-python"
 
 [tool.setuptools.package-data]
